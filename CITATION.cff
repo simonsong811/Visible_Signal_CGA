@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, please cite the associated manuscript and this software release."
+title: "Visible Signal: CGA Assessment Escalation"
+type: software
+version: 1.0.0
+date-released: 2026-07-15
+authors:
+  - family-names: Song
+    given-names: Yu
+    email: songyu@zcmu.edu.cn
+  - family-names: Zhang
+    given-names: Zhen-hui
+    email: zzh18157203717@163.com
+  - family-names: Hu
+    given-names: Ying-zi
+    email: 202411121611038@zcmu.edu.cn
+  - family-names: Gao
+    given-names: Shiyu
+    email: gaoshiyudoctor@163.com
+  - family-names: Liu
+    given-names: Ying-chao
+    email: 19974015@zcmu.edu.cn
+abstract: >-
+  A manuscript-aligned research prototype for recognising constipation-related
+  toileting and continence difficulty as a clinical prompt for comprehensive
+  geriatric assessment in later life. The software is not a diagnostic or
+  treatment tool and does not calculate an independently validated individual risk.
+keywords:
+  - comprehensive geriatric assessment
+  - frailty
+  - cognitive vulnerability
+  - toileting difficulty
+  - continence
+  - clinical decision support
